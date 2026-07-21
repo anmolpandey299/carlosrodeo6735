@@ -7,7 +7,7 @@ Output: results/reproduced/hosted/*.csv
 Scope lock enforced by the analysis policy: objective initiation and pipeline
 reliability only. No model comparison test, no provider comparison test, no
 capability claim. Per-model values are descriptive with denominators and
-intervals; they are never tested against one another.
+intervals, and they are never tested against one another.
 
 Internal study code in the frozen column names and result files is ``OR``.
 Pure standard library, deterministic, no network, no API key.
@@ -130,6 +130,6 @@ def run(verbose: bool = True) -> dict:
 
 
 if __name__ == "__main__":
-    _repo.banner("HOSTED FRONTIER EVALUATION — statistical reproduction")
+    _repo.banner("HOSTED FRONTIER EVALUATION: statistical reproduction")
     run()
     print(f"\nWrote results to {_repo.rel(os.path.join(_repo.REPRODUCED, SUBDIR))}/")

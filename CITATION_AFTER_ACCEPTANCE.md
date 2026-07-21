@@ -77,8 +77,8 @@ statement.
 ## 4. Publish the complete archival dataset
 
 This review artifact contains the frozen records needed to reproduce every result
-reported in the paper. The complete archival dataset — full raw per-trial records,
-per-step event logs, and the per-attempt records behind the hosted evaluation — is
+reported in the paper. The complete archival dataset, comprising full raw per-trial
+records, per-step event logs and the per-attempt records behind the hosted evaluation, is
 larger and is released separately.
 
 | Field | Placeholder |
@@ -122,11 +122,11 @@ The anonymity tests in `tests/test_anonymity_and_portability.py` are written
 against the review copy and will fail once real names are added. That is expected.
 Before publishing:
 
-1. Run `python scripts/verify_results.py` — all checks must still pass.
-2. Run `python scripts/reproduce_all.py --mode statistics` — all tables must still
+1. Run `python scripts/verify_results.py`. All checks must still pass.
+2. Run `python scripts/reproduce_all.py --mode statistics`. All tables must still
    reproduce byte-identically.
-3. Run `python -m pytest tests/ --deselect tests/test_anonymity_and_portability.py`
-   — everything else must still pass.
+3. Run `python -m pytest tests/ --deselect tests/test_anonymity_and_portability.py`.
+   Everything else must still pass.
 4. Regenerate `data/manifests/SHA256SUMS` only if a frozen file legitimately
    changed. It should not change.
 5. Re-run a secret scan on the public repository before the first push.

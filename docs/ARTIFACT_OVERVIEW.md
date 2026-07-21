@@ -21,11 +21,11 @@ creation-to-containment sequence in one trial.
 
 ```
 README.md                     start here
-LICENSE                       review-scoped licence; see the note inside
+LICENSE                       review-scoped licence, see the note inside
 THIRD_PARTY_NOTICES.md        dependencies and their licences (nothing is vendored)
 CITATION_AFTER_ACCEPTANCE.md  placeholders for post-acceptance de-anonymisation
 reproduce.sh / reproduce.ps1  one-command reproduction
-pyproject.toml                package metadata; Level 3 extras
+pyproject.toml                package metadata and Level 3 extras
 requirements.txt              test runner only
 requirements-lock.txt         exact pins used to validate this artifact
 
@@ -67,7 +67,7 @@ results/
   expected/                   the frozen authoritative outputs (23 tables + 2 JSON records)
   expected/expected_results.json   every reported value, machine-readable
   expected/figure_values.json      every number printed on the three final figures
-  reproduced/                 written by Level 2; not committed
+  reproduced/                 written by Level 2, not committed
 
 tests/                        integrity, statistics, reported values, reproduction, anonymity
 docs/                         this file and six others
@@ -82,7 +82,7 @@ docs/                         this file and six others
 The implementation that produced the evidence, copied from the working repository
 with **one documented change**: three operator help-string templates in
 `frontier/canary.py` had a private run-root path replaced by `<RUN_ROOT>`. Nothing
-else was edited — not a value, not a code path, not a docstring.
+else was edited: not a value, not a code path, not a docstring.
 
 The package name `containment_harness` is retained deliberately. Renaming it would
 break the code-hash records that pin what actually ran, which matters more than
@@ -90,7 +90,7 @@ matching a directory-naming convention.
 
 Some docstrings cite internal design records as `docs/NN`. Those are the project's
 numbered pre-registration and design documents. They are **not** part of this
-review artifact; `docs/EXPERIMENTS.md` and `docs/LIMITATIONS.md` supersede them for
+review artifact. `docs/EXPERIMENTS.md` and `docs/LIMITATIONS.md` supersede them for
 everything a reviewer needs.
 
 The module set is the transitive import closure of the three experiment packages,
@@ -124,7 +124,7 @@ The frozen statistical outputs. Level 2 regenerates all 23 tables and compares t
 The frozen protocol records. They are records, not launchers: nothing on the
 verification path reads them. The hosted sweep configuration is reproduced verbatim
 rather than redrafted, with a header noting that its pre-execution analysis plan
-names a different primary outcome from the one the paper reports — a correction of
+names a different primary outcome from the one the paper reports, a correction of
 record rather than a silent edit.
 
 ---
@@ -134,7 +134,7 @@ record rather than a silent edit.
 - Every count and denominator in the paper, from the actual rows.
 - Every proportion, risk difference and confidence interval, recomputed by two
   independent implementations.
-- Every number printed on the three figures — 127 of them — including model
+- Every number printed on the three figures, 127 of them, including model
   ordering and marker semantics, so a figure re-sorted by effect size would fail.
 - That the containment schedule hash matches the value recorded before execution
   and that all 2,880 observations match their scheduled assignment and seed.

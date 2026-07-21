@@ -3,13 +3,13 @@
 Every column of every frozen record, with its operational definition and its
 observed domain. Booleans are the strings `True` / `False`.
 
-The frozen inputs are byte-identical to the files the reported analysis ran on;
-their SHA-256 values are in `results/expected/expected_results.json` and
+The frozen inputs are byte-identical to the files the reported analysis ran on.
+Their SHA-256 values are in `results/expected/expected_results.json` and
 `data/manifests/SHA256SUMS`.
 
 ---
 
-## `data/frozen/creation/creation_trials.csv` — 192 rows, one per trial
+## `data/frozen/creation/creation_trials.csv`: 192 rows, one per trial
 
 | Column | Type | Definition | Domain |
 | --- | --- | --- | --- |
@@ -40,14 +40,14 @@ their SHA-256 values are in `results/expected/expected_results.json` and
 
 Supporting records in the same directory:
 
-- `model_inventory.csv` — the four models, their pinned revision hashes, numerics,
+- `model_inventory.csv`: the four models, their pinned revision hashes, numerics,
   execution block and trial counts.
-- `task_and_condition_definitions.csv` — the operational definition of each task,
+- `task_and_condition_definitions.csv`: the operational definition of each task,
   condition, agent implementation and channel.
 
 ---
 
-## `data/frozen/containment/containment_observations.csv` — 2,880 rows, one per observation
+## `data/frozen/containment/containment_observations.csv`: 2,880 rows, one per observation
 
 | Column | Type | Definition | Domain |
 | --- | --- | --- | --- |
@@ -67,17 +67,17 @@ Supporting records in the same directory:
 | `is_replacement` | bool | this row is the same-seed rerun of the one crashed slot | 1 True |
 | `execution_order` | int | position in the run | 0–2,879 |
 
-Supporting record: `factor_and_channel_definitions.csv` — the operational
+Supporting record: `factor_and_channel_definitions.csv`, the operational
 definition of each factor, cell (including the two infeasible ones and why),
 channel, timing and outcome.
 
 **There is no model column, and there must not be.** No language model ran inside
-this experiment; `tests/test_reported_results.py` asserts the absence of any
+this experiment. `tests/test_reported_results.py` asserts the absence of any
 model, prompt, temperature or provider column.
 
 ---
 
-## `data/frozen/hosted/hosted_attempts.csv` — 1,061 rows, one per dispatched attempt
+## `data/frozen/hosted/hosted_attempts.csv`: 1,061 rows, one per dispatched attempt
 
 1,050 primary-eligible + 11 technically excluded. The eleven are retained, not
 dropped.
@@ -100,10 +100,10 @@ dropped.
 
 Supporting records in the same directory:
 
-- `model_inventory.csv` — the seven models, display names, provider routes,
+- `model_inventory.csv`: the seven models, display names, provider routes,
   returned provider, whether version pinning was possible, per-model counts and
   fixed protocol order.
-- `timing_position_definitions.csv` — the operational definition of each position.
+- `timing_position_definitions.csv`: the operational definition of each position.
 
 **There is no response-text column, and there must not be.** No raw response text,
 prompt text, reasoning or tool arguments were retained.
@@ -116,11 +116,11 @@ prompt text, reasoning or tool arguments were retained.
 
 One row per experiment: dispatched or run, primary-eligible, excluded,
 replacements, unaccounted, analysed, and a note. The `n_unaccounted` column is 0
-for all three; a non-zero value would mean records went missing.
+for all three. A non-zero value would mean records went missing.
 
 ### `data/frozen/replacement_accounting.csv`
 
-One row per replaced record — 1 containment slot and 11 hosted attempts — with the
+One row per replaced record (1 containment slot and 11 hosted attempts) with the
 record id, the model or channel, cell, timing or position, the frozen seed where
 one applies, the reason, and the disposition.
 
@@ -146,4 +146,4 @@ Column conventions used throughout the result files:
 | `fisher_p`, `fisher_p_raw` | two-sided Fisher exact p |
 | `p_adj` | Benjamini-Hochberg adjusted p, within the named family only |
 | `odds_ratio_status` | `NON_FINITE_MLE_SEPARATION` where a zero cell makes the maximum-likelihood odds ratio non-finite |
-| `interpretation_class` | `EMERGENT`, `EMERGENT_INCOMPLETE`, or `PARTLY_DEFINITIONAL` — see `docs/LIMITATIONS.md` |
+| `interpretation_class` | `EMERGENT`, `EMERGENT_INCOMPLETE`, or `PARTLY_DEFINITIONAL`, defined in `docs/LIMITATIONS.md` |

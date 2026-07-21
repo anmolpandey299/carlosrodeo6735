@@ -2,7 +2,7 @@
 """Regenerate data/manifests/SHA256SUMS.
 
 The manifest covers the frozen experimental records, the frozen protocol
-configurations and the expected results — the material whose integrity a
+configurations and the expected results: the material whose integrity a
 reviewer needs to be able to check. It deliberately does NOT cover source
 files, documentation or generated output, so that editing a docstring or
 regenerating results does not produce a spurious integrity failure.

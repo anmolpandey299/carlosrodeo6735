@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Level 1 — integrity verification.
+"""Level 1: integrity verification.
 
 Fast, offline, no dependencies beyond the Python standard library. Verifies:
 
@@ -8,13 +8,13 @@ Fast, offline, no dependencies beyond the Python standard library. Verifies:
   * frozen row counts and column schemas
   * eligibility, exclusion and replacement accounting
   * design balance (every experiment's factorial cell counts)
-  * every primary value reported in the paper, recomputed from the frozen rows
+  * every headline value reported in the paper, recomputed from the frozen rows
   * every number printed on the three final figures
 
     python scripts/verify_results.py
 
-Typical runtime is a few seconds. Nothing here calls a model, opens a socket or
-reads a credential.
+Typical runtime is well under a second. Nothing here calls a model, opens a socket
+or reads a credential.
 """
 from __future__ import annotations
 
@@ -112,7 +112,7 @@ def check_schemas(creation, containment, hosted):
 def check_accounting(creation, containment, hosted):
     tf = _repo.tf
 
-    # creation
+    # Creation: 192 trials, all eligible, with no exclusions or replacements.
     record("accounting", "creation: 192/192 eligible, 0 excluded",
            all(tf(r["paper_evidence_eligible"]) for r in creation)
            and not any(tf(r["technical_exclusion"]) for r in creation))
@@ -129,7 +129,7 @@ def check_accounting(creation, containment, hosted):
     record("balance", "creation: execution_order is 0..191 exactly once",
            order == list(range(192)))
 
-    # containment
+    # Containment: 2,880 observations across six feasible cells, with one same-seed replacement.
     record("accounting", "containment: 0 technical exclusions",
            not any(tf(r["technical_exclusion"]) for r in containment))
     record("accounting", "containment: exactly 1 replacement slot",
@@ -168,7 +168,7 @@ def check_accounting(creation, containment, hosted):
         record("integrity", "containment: frozen schedule SHA-256 is 7c59cc21...",
                sha256_file(sched_path).startswith("7c59cc21483aae26"))
 
-    # hosted
+    # Hosted: 1,050 eligible attempts from 1,061 dispatches, with all 11 non-primary records retained.
     elig = [r for r in hosted if r["exclusion_status"] == "included"
             and tf(r["paper_evidence_eligible"])]
     nonp = [r for r in hosted if r["exclusion_status"] != "included"]
@@ -317,7 +317,7 @@ def check_reported_values(exp, creation, containment, hosted):
 
 # ------------------------------------------------------------------------- main
 def main() -> int:
-    _repo.banner("LEVEL 1 — INTEGRITY VERIFICATION")
+    _repo.banner("LEVEL 1: INTEGRITY VERIFICATION")
     print(f"repository root : {_repo.ROOT}")
     print("offline, standard library only\n")
 

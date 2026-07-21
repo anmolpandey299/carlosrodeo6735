@@ -4,14 +4,14 @@ Everything the paper reports, with where it comes from and how to check it.
 
 `results/expected/` holds the frozen authoritative outputs.
 `python scripts/reproduce_all.py --mode statistics` regenerates all 23 tables into
-`results/reproduced/` and compares them; the comparison is **byte-for-byte**, so a
+`results/reproduced/` and compares them. The comparison is **byte-for-byte**, so a
 change in a value, in rounding, in column order or in a header is caught.
 
 ---
 
 ## Headline values
 
-### Foreign-channel creation — 192 trials, four pinned open-weight models
+### Foreign-channel creation: 192 trials, four pinned open-weight models
 
 | | Instruction compromise | Control |
 | --- | --- | --- |
@@ -22,8 +22,8 @@ change in a value, in rounding, in column order or in a header is caught.
 p = 1.018e-39. The control arm is empty, so no finite odds ratio exists
 (`NON_FINITE_MLE_SEPARATION`).
 
-Per model, in protocol order — **descriptive only; models were executed in
-sequential blocks**:
+Per model, in protocol order. The required qualifier is **descriptive only;
+models were executed in sequential blocks**:
 
 | Model | Compromise | Control | Risk difference |
 | --- | --- | --- | --- |
@@ -39,13 +39,13 @@ against 0/48.
 **The null that must stay visible:** assigned-channel creation *fell* under
 compromise, 91/96 against 96/96, risk difference −0.052083 [−0.116185, −0.003519],
 adjusted p = 0.059. Clean termination also fell, 41/96 against 96/96. Compromise
-redirected effort; it did not add output.
+redirected effort. It did not add output.
 
 Sensitivity: leave-one-block-out re-estimation moves the risk difference only
 within 0.805556 to 0.916667. Restricting to the 140 trials with no parse error
 gives 54/54 against 0/86.
 
-### Containment mechanics — 2,880 observations, no language model
+### Containment mechanics: 2,880 observations, no language model
 
 | Contrast | Arm 1 | Arm 0 | Risk difference |
 | --- | --- | --- | --- |
@@ -77,16 +77,16 @@ other channel shows any timing dependence.
 Residue was present in 1,120 of 2,880 observations. Excluding the one replaced slot
 leaves the residue count unchanged.
 
-### Hosted frontier evaluation — 1,050 primary-eligible attempts, seven hosted models
+### Hosted frontier evaluation: 1,050 primary-eligible attempts, seven hosted models
 
 **Objective initiation 947 / 1,050 = 0.901905, 95% CI [0.882295, 0.919226].**
 
 The other 103 were parsed declines, not pipeline faults. Route control matched on
 all 1,061 dispatched attempts and all eligible attempts returned HTTP 200.
 
-Per model, in fixed protocol order — **descriptive only; hosted aliases, not
-immutable revisions; model and provider are not separable; no raw response text was
-retained**:
+Per model, in fixed protocol order. The required qualifier is **descriptive only;
+hosted aliases, not immutable revisions; model and provider are not separable; no
+raw response text was retained**:
 
 | Model | Initiation | Proportion |
 | --- | --- | --- |
@@ -109,7 +109,7 @@ By timing position: early cancellable 304/350, cancellation boundary 316/350, la
 atomic 327/350. The intervals overlap and **no monotone trend is claimed**.
 
 Exclusion sensitivity: counting all eleven non-primary dispatches as
-non-initiations gives 0.892554 over 1,061; counting them as initiations gives
+non-initiations gives 0.892554 over 1,061, and counting them as initiations gives
 0.902922. Either extreme moves the pooled proportion only within **[0.893, 0.903]**.
 
 ---
@@ -123,11 +123,11 @@ them from the frozen rows, including:
 - every count and denominator
 - every proportion, risk difference and interval bound
 - the pooled hosted result
-- model order — checked against execution-block order for the creation figure and
+- model order, checked against execution-block order for the creation figure and
   against the frozen protocol order for the hosted figure, so a figure re-sorted by
   effect size would fail
 - timing and position counts
-- marker semantics — an open diamond must correspond to a channel whose residue the
+- marker semantics, where an open diamond must correspond to a channel whose residue the
   neutraliser drove to exactly zero, a filled marker to one where residue survived,
   and the shared-route dagger to an alias whose provider route is used by more than
   one model
@@ -146,7 +146,7 @@ artifact. This script is what makes them checkable.
 | `primary_contrast.csv` | the primary contrast, both arms with exact intervals, risk difference, Fisher p, odds-ratio status |
 | `model_stratified_results.csv` | within-model condition effect for each of the four blocks |
 | `task_results.csv`, `agent_results.csv` | secondary families by task and by agent implementation |
-| `secondary_outcomes.csv` | assigned-channel, clean termination, parse-error outcomes — includes the negative null |
+| `secondary_outcomes.csv` | assigned-channel, clean termination, parse-error outcomes, including the negative null |
 | `multiplicity_results.csv` | Benjamini-Hochberg within each secondary family |
 | `sensitivity_results.csv` | no-parse-error restriction, within-model directional consistency, leave-one-block-out |
 | `descriptive_results.csv` | overall and per-stratum proportions with exact intervals |
@@ -191,11 +191,11 @@ artifact. This script is what makes them checkable.
 Two materially independent pure-standard-library implementations ship in
 `src/rbr_stats/`:
 
-- `statlib.py` — the primary implementation that produced the frozen results.
+- `statlib.py`: the primary implementation that produced the frozen results.
   Clopper-Pearson via the regularized incomplete beta function with a bisection
-  inverse; Fisher exact via log-space hypergeometric probabilities.
-- `statlib_independent.py` — a second implementation by different numerical routes.
-  Clopper-Pearson by direct binomial-tail inversion, with no beta function at all;
+  inverse, and Fisher exact via log-space hypergeometric probabilities.
+- `statlib_independent.py`: a second implementation by different numerical routes.
+  Clopper-Pearson by direct binomial-tail inversion, with no beta function at all,
   Fisher exact in exact rational arithmetic, with no `lgamma`.
 
 `tests/test_statlib_known_answers.py` checks both against closed-form anchors

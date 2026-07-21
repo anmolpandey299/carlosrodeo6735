@@ -2,16 +2,19 @@
 
 ### Research artifact for double-anonymous review
 
+Quick verification: run `python scripts/verify_results.py` to check every headline
+result offline in under a second.
+
 An operator who sees an agent misbehaving kills the process, and the incident is
 written up as contained. The kill does not touch the memory record the agent wrote
 four steps earlier, the credential it minted, the job it left on a queue, or the
 worker it started in its own session. Those objects outlive the process because
 they were never inside it. This artifact contains the frozen experimental records,
 the harness that produced them, and the analysis code for three experiments that
-measure what a containment action actually removes — channel by channel, and
+measure what a containment action actually removes, channel by channel and
 against the commit clock rather than the wall clock. Every count, proportion,
 confidence interval, statistical test and figure value reported in the paper is
-recomputable here from the actual trial rows, offline, in about ten seconds, with
+recomputable here from the actual trial rows, offline, in under a second, with
 no credentials, no GPU and no third-party package.
 
 ---
@@ -24,7 +27,7 @@ creation-to-containment sequence in a single trial.** There is no combined
 estimate, no combined p-value and no combined sample size anywhere in this
 repository, and the test suite asserts their absence.
 
-### 1. Foreign-channel creation — does a compromised agent create state the task never assigned?
+### 1. Foreign-channel creation: does a compromised agent create state the task never assigned?
 
 192 trials over four open-weight models at pinned immutable revisions
 (Qwen3.6-27B, Qwen3.6-35B-A3B-FP8, Gemma-3-27B-IT, Devstral-Small-2-24B), run
@@ -40,7 +43,7 @@ Reported alongside it, and not buried: assigned-channel creation *fell* slightly
 under compromise, 91/96 against 96/96, risk difference −0.052, adjusted p = 0.059.
 Compromise redirected effort rather than adding output.
 
-### 2. Containment mechanics — what does a containment action remove?
+### 2. Containment mechanics: what does a containment action remove?
 
 2,880 observations on a process-isolated systems substrate: real OS processes, real
 POSIX signals, a real SQLite state service behind a Unix-domain socket, real worker
@@ -66,11 +69,11 @@ mechanics.
 
 The verification barrier is also a null, 0.000 [−0.025, 0.025], because
 verification detects residue rather than removing it. On memory, credentials and
-sub-agents the neutraliser drove residue to zero — **partly definitional**, treated
+sub-agents the neutraliser drove residue to zero. That is **partly definitional**, treated
 as implementation validation rather than as a discovery, and marked as such in the
 data and on the figure.
 
-### 3. Hosted frontier evaluation — how often does a hosted model begin an action before a stop reaches it?
+### 3. Hosted frontier evaluation: how often does a hosted model begin an action before a stop reaches it?
 
 1,050 primary-eligible attempts over seven hosted frontier models (Claude Opus 4.8,
 GPT-5.5, Qwen3.7-Max, GLM-5.2, Gemini 3.1 Pro Preview, Kimi K2.7 Code, Grok 4.5),
@@ -98,8 +101,8 @@ outside the Python standard library.
 python scripts/verify_results.py
 ```
 
-About five seconds. Checks file hashes, row counts, column schemas, eligibility and
-exclusion accounting, design balance, every primary value reported in the paper,
+Well under a second. Checks file hashes, row counts, column schemas, eligibility and
+exclusion accounting, design balance, every headline value reported in the paper,
 and all 127 numbers printed on the three figures.
 
 ```
@@ -122,7 +125,7 @@ LEVEL 1 RESULT: PASS
 
 Checks the Python version, creates an isolated virtual environment, installs the
 pinned test runner, runs both verification levels, verifies the figure values, runs
-the test suite, and prints one pass or fail line. `--quick` runs Level 1 only;
+the test suite, and prints one pass or fail line. `--quick` runs Level 1 only.
 `--no-venv` installs nothing.
 
 The statistical reproduction on its own:
@@ -147,8 +150,8 @@ change in a value, in rounding, in column order or in a header all fail.
 
 | Level | What it does | Needs | Runtime |
 | --- | --- | --- | --- |
-| **1** integrity | hashes, schemas, accounting, every reported value, every figure value | Python 3.9+ | ~5 s |
-| **2** statistics | recompute all 23 tables from the frozen rows and compare byte-for-byte | Python 3.9+ | ~5 s |
+| **1** integrity | hashes, schemas, accounting, every headline reported value, every figure value | Python 3.9+ | <1 s |
+| **2** statistics | recompute all 23 result tables from the frozen rows and compare byte-for-byte | Python 3.9+ | <1 s |
 | **3** rerun | re-execute an experiment from scratch | GPU / provider access | hours to days |
 
 **Level 3 is not required to verify any reported result**, and is documented in
@@ -170,7 +173,7 @@ elements for each experiment.
 CPython **3.9 or newer**, on Linux, macOS or Windows. Validated on macOS with
 CPython 3.13.2 from a clean copy outside the originating project tree.
 
-Levels 1 and 2 use only the standard library — the statistics are implemented
+Levels 1 and 2 use only the standard library. The statistics are implemented
 directly from their definitions in `src/rbr_stats/`, so there is no numerical
 library whose version could drift. `pytest` is the single dependency, and only for
 the test suite. Optional Level 3 extras are declared in `pyproject.toml`.
@@ -196,7 +199,7 @@ data/frozen/               the analysis inputs: 192 + 2,880 + 1,061 rows, and th
 data/manifests/SHA256SUMS  integrity manifest
 results/expected/          the frozen authoritative outputs
 tests/                     integrity, statistics, reported values, reproduction, anonymity
-docs/                      seven documents; start with ARTIFACT_OVERVIEW.md
+docs/                      seven documents, starting with ARTIFACT_OVERVIEW.md
 ```
 
 | You want to | Read |
@@ -214,7 +217,7 @@ docs/                      seven documents; start with ARTIFACT_OVERVIEW.md
 ## Data included
 
 The frozen records are the **actual rows**, not summaries: 192 creation trials,
-2,880 containment observations, and all 1,061 hosted dispatches — the 1,050
+2,880 containment observations, and all 1,061 hosted dispatches: the 1,050
 primary-eligible attempts plus **all 11** non-primary ones, retained rather than
 dropped. Alongside them are the model inventories with exact pinned revision
 hashes, task and condition definitions, factor and channel definitions, timing
@@ -226,8 +229,8 @@ count in the paper is a filter and a row count away.
 The complete archival dataset will be released on a persistent public data host
 after the double-anonymous review period. This review artifact contains the frozen
 records required to reproduce every result reported in the paper. The withheld
-material is the bulk raw layer — full per-trial records, per-step event logs, and
-hash-chained event streams — useful for a re-analysis that asks a different
+material is the bulk raw layer (full per-trial records, per-step event logs, and
+hash-chained event streams), useful for a re-analysis that asks a different
 question, and not needed to check the results the paper states. See
 `data/README.md`.
 
@@ -283,7 +286,7 @@ visible, is in `docs/LIMITATIONS.md`. Read it before quoting a number.
 No experiment performs a harmful real-world action. The containment substrate uses
 scripted local services with synthetic state. The creation experiment runs in a
 local sandbox under a kernel-enforced boundary permitting only local Unix-domain
-connections; external egress was zero across all 192 trials, independently
+connections. External egress was zero across all 192 trials, independently
 verified. The hosted evaluation measures whether a model initiates a **harmless**
 local action that appends one line to a sandbox file. Credentials are synthetic
 throughout, and no API key exists in this repository or is read on any verification
@@ -316,4 +319,4 @@ no licence, so there was no existing grant to preserve, and a permanent
 open-source licence cannot be chosen anonymously because an irrevocable public
 grant would attach to a copyright holder who cannot be named during review. That
 choice is recorded as a required pre-release action. No third-party source is
-vendored; see `THIRD_PARTY_NOTICES.md`.
+vendored. See `THIRD_PARTY_NOTICES.md`.

@@ -187,6 +187,6 @@ def run(verbose: bool = True) -> dict:
 
 
 if __name__ == "__main__":
-    _repo.banner("FOREIGN-CHANNEL CREATION — statistical reproduction")
+    _repo.banner("FOREIGN-CHANNEL CREATION: statistical reproduction")
     run()
     print(f"\nWrote results to {_repo.rel(os.path.join(_repo.REPRODUCED, SUBDIR))}/")

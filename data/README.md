@@ -11,7 +11,7 @@ Column-by-column definitions are in `../docs/DATA_DICTIONARY.md`.
 
 ## What is here
 
-### Analysis inputs — the actual rows, not summaries
+### Analysis inputs: the actual rows, not summaries
 
 | File | Rows | Contents |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ Column-by-column definitions are in `../docs/DATA_DICTIONARY.md`.
 | File | Contents |
 | --- | --- |
 | `frozen/eligibility_and_exclusion_accounting.csv` | per experiment: dispatched or run, primary-eligible, excluded, replacements, unaccounted, analysed. `n_unaccounted` is 0 for all three |
-| `frozen/replacement_accounting.csv` | one row per replaced record — 1 containment slot, 11 hosted attempts — with the reason and the disposition |
+| `frozen/replacement_accounting.csv` | one row per replaced record (1 containment slot, 11 hosted attempts) with the reason and the disposition |
 
 ### Fixtures and manifests
 
@@ -64,7 +64,7 @@ or as part of Level 1: `python scripts/verify_results.py`.
 
 The archival dataset is larger than a review repository should be. It holds the
 full raw per-trial records, per-step event logs, hash-chained event streams, and
-the per-attempt records from which the frozen analysis inputs were reconstructed —
+the per-attempt records from which the frozen analysis inputs were reconstructed,
 material useful for a re-analysis that asks a different question, but not needed to
 check the results the paper states.
 
@@ -77,7 +77,7 @@ test and figure value follows from the files in this directory, and
 This one is not withheld pending release. **It was never retained.**
 
 Every hosted record carries `output_redaction_status =
-redacted_no_raw_response_stored`. A content hash of each response is kept; no raw
+redacted_no_raw_response_stored`. A content hash of each response is kept. No raw
 response text, prompt text, reasoning, refusal text or tool arguments were stored
 anywhere. Enforcement is structural: the record serialiser performs a recursive
 scan at every depth against a forbidden-key list and raises naming only the
@@ -92,7 +92,7 @@ from source text. This will not change on publication.
 
 Not redistributed. The four open-weight revisions are identified by their exact
 revision hashes in `frozen/creation/model_inventory.csv` so that a reader can
-obtain the same artifacts; each remains subject to its own licence, to be accepted
+obtain the same artifacts. Each remains subject to its own licence, to be accepted
 directly from its provider. The seven hosted models are services, not files.
 
 ---
@@ -101,7 +101,7 @@ directly from its provider. The seven hosted models are services, not files.
 
 | Experiment | Grade | Note |
 | --- | --- | --- |
-| Creation | P0 / near-P0 | full raw input and output retained; all content hashes verified |
+| Creation | P0 / near-P0 | full raw input and output retained, all content hashes verified |
 | Containment | P1 (bounded) | one disclosed gap: the execution driver's byte identity was lost after an infrastructure crash. Schedule, seeds, backend, observer and raw records were preserved and verified, and all analysis was regenerated from the raw records |
 | Hosted | P2, with P3 for response semantics | hosted aliases carry no version pin, and no response text was retained |
 

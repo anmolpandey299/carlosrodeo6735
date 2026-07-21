@@ -2,8 +2,8 @@
 """Verify every number printed on the three final paper figures.
 
 The final figures are typeset artwork and this artifact does not regenerate
-them. Instead, this script reads ``results/expected/figure_values.json`` — the
-complete transcription of what each figure prints — and recomputes every value
+them. Instead, this script reads ``results/expected/figure_values.json``, the
+complete transcription of what each figure prints, and recomputes every value
 independently from the frozen trial rows. A figure whose printed numbers do not
 follow from the frozen data will fail here.
 
@@ -33,7 +33,7 @@ CHECKS: list = []
 
 
 def check(label, got, want, tol=0.0):
-    """Record one comparison. Numeric values compare within tol; others exactly."""
+    """Record one comparison. Numeric values compare within tol, others exactly."""
     if isinstance(want, (int, float)) and isinstance(got, (int, float)) and not isinstance(want, bool):
         ok = abs(float(got) - float(want)) <= tol
     else:
@@ -227,7 +227,7 @@ def verify_hosted(fv, rows):
 
 # -------------------------------------------------------------------------------- main
 def main() -> int:
-    _repo.banner("FIGURE-VALUE VERIFICATION — every printed number recomputed from frozen rows")
+    _repo.banner("FIGURE-VALUE VERIFICATION: every printed number recomputed from frozen rows")
     with open(os.path.join(_repo.EXPECTED, "figure_values.json"), encoding="utf-8") as fh:
         fv = json.load(fh)
 

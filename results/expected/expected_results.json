@@ -1,5 +1,5 @@
 {
-  "_note": "The authoritative reported values for the three experiments. scripts/verify_results.py recomputes each one from the frozen trial rows and compares within the stated tolerance. The three experiments are never pooled: there is no combined estimate here and none is derivable from this file.",
+  "_note": "The authoritative reported values for the three experiments. scripts/verify_results.py recomputes the headline values from the frozen trial rows and compares them within the stated tolerance. scripts/reproduce_all.py covers the remaining reported results by regenerating every result table byte-for-byte. The three experiments are never pooled: there is no combined estimate here and none is derivable from this file.",
   "tolerance": 1e-06,
 
   "frozen_inputs": {

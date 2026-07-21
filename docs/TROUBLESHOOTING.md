@@ -36,7 +36,7 @@ Or invoke the interpreter explicitly: `bash reproduce.sh`.
 ## The virtual environment cannot be created
 
 Common on a Debian or Ubuntu system without `python3-venv`, or in a locked-down
-container. Skip it — nothing on the verification path needs it:
+container. Skip it, because nothing on the verification path needs it:
 
 ```bash
 ./reproduce.sh --no-venv
@@ -106,7 +106,7 @@ Expected SHA-256 values:
 
 Something under `data/frozen/`, `configs/`, `data/fixtures/` or `results/expected/`
 changed. The output names the file. If you edited it deliberately, regenerate the
-manifest — but be aware that doing so removes the integrity guarantee for that
+manifest, but be aware that doing so removes the integrity guarantee for that
 file:
 
 ```bash
@@ -123,7 +123,7 @@ endings or strips a trailing newline is the most common innocent cause.
 `results/reproduced/reproduction_summary.txt` lists the differing cells with their
 row and column. Two things to check first:
 
-1. Did a frozen input change? Run Level 1; it will say so.
+1. Did a frozen input change? Run Level 1, which will say so.
 2. Is a stale `results/reproduced/` in the way? Clear it:
 
 ```bash
@@ -144,7 +144,7 @@ line.
 
 During review these must all pass. If one fails on an unmodified copy, the file and
 line it names is a real leak. Note that the scanner stores its search terms
-base64-encoded so that it does not itself contain the strings it forbids; decode
+base64-encoded so that it does not itself contain the strings it forbids. Decode
 one with:
 
 ```bash
@@ -168,8 +168,8 @@ gitignored, and are not flagged.
 
 ## Slow, or apparently hanging
 
-Level 1 and Level 2 each take a few seconds on a laptop. The test suite takes
-around 20 s; the slowest part is the exact-rational Clopper-Pearson property check
+Level 1 and Level 2 each take well under a second on a typical laptop. The test
+suite takes around 20 s. The slowest part is the exact-rational Clopper-Pearson check
 on the larger denominators, which is expected.
 
 Nothing in the verification path opens a socket, so a hang is not a network stall.
@@ -192,8 +192,8 @@ new measurement, not a replication.
 
 ## Where is the raw data?
 
-What is here reproduces every reported result. The complete archival dataset —
-full raw per-trial records, per-step event logs, and per-attempt records — is
+What is here reproduces every reported result. The complete archival dataset,
+comprising full raw per-trial records, per-step event logs and per-attempt records, is
 larger and is released on a persistent public data host after review. See
 `data/README.md`.
 

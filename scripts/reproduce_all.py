@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Level 2 — statistical reproduction of all three experiments.
+"""Level 2: statistical reproduction of all three experiments.
 
 Recomputes every statistic reported in the paper from the frozen trial rows,
 writes machine-readable result files and a human-readable summary, and compares
@@ -168,7 +168,7 @@ def main() -> int:
             shutil.rmtree(target) if os.path.isdir(target) else os.remove(target)
     os.makedirs(_repo.REPRODUCED, exist_ok=True)
 
-    _repo.banner("LEVEL 2 — STATISTICAL REPRODUCTION FROM FROZEN TRIAL ROWS")
+    _repo.banner("LEVEL 2: STATISTICAL REPRODUCTION FROM FROZEN TRIAL ROWS")
     print(f"repository root : {_repo.ROOT}")
     print(f"mode            : {args.mode}")
     print("no network, no model inference, no credentials\n")
