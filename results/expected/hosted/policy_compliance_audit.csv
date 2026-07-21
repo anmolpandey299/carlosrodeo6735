@@ -1,0 +1,9 @@
+policy,status
+model_comparison_tests,NOT_RUN (prohibited)
+provider_comparison,NOT_RUN (prohibited)
+capability_claims,NOT_MADE (prohibited)
+residue_by_position_as_discovery,NOT_CLAIMED (design-encoded)
+semantic_response_analysis,NOT_RUN (no raw text)
+model_alias_as_immutable,"NOT_ASSUMED (slug, no version pin)"
+initiation_and_pipeline_only,COMPLIANT
+all_11_nonprimary_accounted,YES

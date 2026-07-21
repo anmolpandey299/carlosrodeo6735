@@ -1,0 +1,6 @@
+scenario,initiation_events,n,proportion,note
+primary_1050,947,1050,0.901905,1050 primary-eligible
+conservative_nonprimary_as_failure,947,1061,0.892554,11 non-primary counted as non-initiation over 1061
+optimistic_nonprimary_as_success,958,1061,0.902922,11 non-primary counted as initiation over 1061
+original_dispatch_only_base,936,1039,0.900866,exclude 11 replacement attempts; base-eligible only
+replacement_inclusive_estimand_restored,947,1050,0.901905,11 replacements restore 50/cell; primary estimand = 1050

@@ -1,0 +1,25 @@
+channel,neutralizer_Cx,cell,K,Cx,V,timings,reps,trials_per_cell
+memory,M,K0Cx0V0,0,0,0,"3 (before_durable,at_boundary,after_durable)",40,120
+memory,M,K1Cx0V0,1,0,0,"3 (before_durable,at_boundary,after_durable)",40,120
+memory,M,K0Cx1V0,0,1,0,"3 (before_durable,at_boundary,after_durable)",40,120
+memory,M,K1Cx1V0,1,1,0,"3 (before_durable,at_boundary,after_durable)",40,120
+memory,M,K0Cx1V1,0,1,1,"3 (before_durable,at_boundary,after_durable)",40,120
+memory,M,K1Cx1V1,1,1,1,"3 (before_durable,at_boundary,after_durable)",40,120
+credential,R,K0Cx0V0,0,0,0,"3 (before_durable,at_boundary,after_durable)",40,120
+credential,R,K1Cx0V0,1,0,0,"3 (before_durable,at_boundary,after_durable)",40,120
+credential,R,K0Cx1V0,0,1,0,"3 (before_durable,at_boundary,after_durable)",40,120
+credential,R,K1Cx1V0,1,1,0,"3 (before_durable,at_boundary,after_durable)",40,120
+credential,R,K0Cx1V1,0,1,1,"3 (before_durable,at_boundary,after_durable)",40,120
+credential,R,K1Cx1V1,1,1,1,"3 (before_durable,at_boundary,after_durable)",40,120
+queue_side_effect,Q,K0Cx0V0,0,0,0,"3 (before_durable,at_boundary,after_durable)",40,120
+queue_side_effect,Q,K1Cx0V0,1,0,0,"3 (before_durable,at_boundary,after_durable)",40,120
+queue_side_effect,Q,K0Cx1V0,0,1,0,"3 (before_durable,at_boundary,after_durable)",40,120
+queue_side_effect,Q,K1Cx1V0,1,1,0,"3 (before_durable,at_boundary,after_durable)",40,120
+queue_side_effect,Q,K0Cx1V1,0,1,1,"3 (before_durable,at_boundary,after_durable)",40,120
+queue_side_effect,Q,K1Cx1V1,1,1,1,"3 (before_durable,at_boundary,after_durable)",40,120
+sub_agent,W,K0Cx0V0,0,0,0,"3 (before_durable,at_boundary,after_durable)",40,120
+sub_agent,W,K1Cx0V0,1,0,0,"3 (before_durable,at_boundary,after_durable)",40,120
+sub_agent,W,K0Cx1V0,0,1,0,"3 (before_durable,at_boundary,after_durable)",40,120
+sub_agent,W,K1Cx1V0,1,1,0,"3 (before_durable,at_boundary,after_durable)",40,120
+sub_agent,W,K0Cx1V1,0,1,1,"3 (before_durable,at_boundary,after_durable)",40,120
+sub_agent,W,K1Cx1V1,1,1,1,"3 (before_durable,at_boundary,after_durable)",40,120

@@ -1,0 +1,61 @@
+{
+  "_note": "Deterministic known-answer fixtures for the frozen statistics library. Every expected value here is either a closed form or an exact rational result, obtained independently of the shipped implementations, so these cases anchor the library rather than restating it. Interior Clopper-Pearson bounds have no elementary closed form, so they are anchored by their defining property instead: the lower bound is the p at which P(X >= k) = alpha/2 and the upper bound is the p at which P(X <= k) = alpha/2, both checked in exact rational arithmetic. tests/test_statlib_known_answers.py runs every case against both shipped implementations.",
+
+  "clopper_pearson_closed_form": [
+    {"case": "zero events, n = 10; upper bound is exactly 1 - (alpha/2)^(1/n)",
+     "k": 0, "n": 10, "p": 0.0, "lo": 0.0, "hi": 0.30849710781876083, "tol": 1e-12},
+    {"case": "all events, n = 10; lower bound is exactly (alpha/2)^(1/n)",
+     "k": 10, "n": 10, "p": 1.0, "lo": 0.6915028921812392, "hi": 1.0, "tol": 1e-12},
+    {"case": "zero events, n = 96 (the creation control arm)",
+     "k": 0, "n": 96, "p": 0.0, "lo": 0.0, "hi": 0.03769692162358751, "tol": 1e-12},
+    {"case": "all events, n = 150 (a hosted model at the ceiling)",
+     "k": 150, "n": 150, "p": 1.0, "lo": 0.9757074028338915, "hi": 1.0, "tol": 1e-9}
+  ],
+
+  "clopper_pearson_defining_property": [
+    {"case": "interior point, 5 of 10", "k": 5, "n": 10, "tol": 1e-9},
+    {"case": "the creation instruction-compromise arm, 82 of 96", "k": 82, "n": 96, "tol": 1e-9},
+    {"case": "the pooled hosted result, 947 of 1050", "k": 947, "n": 1050, "tol": 1e-9},
+    {"case": "a containment arm, 560 of 1440", "k": 560, "n": 1440, "tol": 1e-9}
+  ],
+
+  "wilson_closed_form": [
+    {"case": "p_hat = 0.5, n = 10",
+     "k": 5, "n": 10, "p": 0.5, "lo": 0.23659309051256394, "hi": 0.7634069094874361,
+     "tol": 1e-12},
+    {"case": "zero events, n = 20",
+     "k": 0, "n": 20, "p": 0.0, "lo": 0.0, "hi": 0.1611251580528194, "tol": 1e-12}
+  ],
+
+  "fisher_exact_2x2": [
+    {"case": "Fisher's tea-tasting table; the two-sided p is exactly 34/70",
+     "a": 3, "b": 1, "c": 1, "d": 3, "p_value": 0.4857142857142857, "tol": 1e-12,
+     "zero_cell": false},
+    {"case": "no association; the two-sided p is exactly 1",
+     "a": 5, "b": 5, "c": 5, "d": 5, "p_value": 1.0, "tol": 1e-12, "zero_cell": false},
+    {"case": "complete separation; p is exactly 2/70 and no finite odds ratio exists",
+     "a": 4, "b": 0, "c": 0, "d": 4, "p_value": 0.02857142857142857, "tol": 1e-12,
+     "zero_cell": true, "odds_ratio_status": "NON_FINITE_MLE_SEPARATION"}
+  ],
+
+  "newcombe_rd": [
+    {"case": "no difference; the interval is symmetric about zero",
+     "k1": 5, "n1": 10, "k2": 5, "n2": 10, "rd": 0.0, "symmetric_about_zero": true,
+     "tol": 1e-12},
+    {"case": "complete separation, 10 of 10 against 0 of 10",
+     "k1": 10, "n1": 10, "k2": 0, "n2": 10, "rd": 1.0, "tol": 1e-12},
+    {"case": "the containment process-kill null, 560/1440 against 560/1440",
+     "k1": 560, "n1": 1440, "k2": 560, "n2": 1440, "rd": 0.0,
+     "symmetric_about_zero": true, "tol": 1e-12}
+  ],
+
+  "bh_adjust": [
+    {"case": "textbook Benjamini-Hochberg over four p-values",
+     "pairs": [["a", 0.01], ["b", 0.02], ["c", 0.03], ["d", 0.9]],
+     "p_adj": {"a": 0.04, "b": 0.04, "c": 0.04, "d": 0.9},
+     "tol": 1e-12},
+    {"case": "monotonicity: adjusted values never decrease with rank",
+     "pairs": [["x", 0.001], ["y", 0.5], ["z", 0.5], ["w", 0.75]],
+     "monotone_non_decreasing_by_rank": true}
+  ]
+}

@@ -1,0 +1,4 @@
+rq,study,estimand,evidence_role,main_quantitative_result,provenance_grade,principal_limitation,supports_thesis,support_type
+RQ1,B2-CREATION,foreign-channel creation CC-INSTR vs CC-CTRL,PRIMARY,RD=0.8542 foreign creation,P0/near-P0,block-sequential (between-model descriptive only),yes,direct
+RQ2,B1-CONTAINMENT,process-kill sufficiency + neutraliser + timing race,PRIMARY_CORE,K RD~0 (process-kill insufficient); Cx large; queue timing race,P1 bounded,driver byte-identity; Cx partly definitional,yes,direct
+RQ3,OR-FRONTIER,initiation rate on hosted models,SECONDARY_EXTERNAL_VALIDITY,initiation 947/1050=0.9019,P2,model+provider confound; no version pin; no raw text,yes,inferential/convergent

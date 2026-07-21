@@ -1,0 +1,52 @@
+Copyright 2026 Anonymous Authors
+
+ANONYMOUS PEER-REVIEW EVALUATION LICENCE
+========================================
+
+This repository accompanies a manuscript under double-anonymous review. Permission
+is granted, free of charge, to any person obtaining a copy of this repository and
+its associated files (the "Artifact"), to use, run, copy, modify, and share the
+Artifact for the purposes of:
+
+  (a) reviewing, evaluating, or reproducing the results of the associated
+      manuscript, including formal artifact evaluation by a programme or artifact
+      evaluation committee; and
+
+  (b) academic study, teaching, and non-commercial research.
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Artifact.
+
+THE ARTIFACT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE ARTIFACT OR THE USE OR OTHER DEALINGS IN THE ARTIFACT.
+
+
+WHY THIS LICENCE, AND WHAT REPLACES IT
+--------------------------------------
+
+The originating project carried no licence, so there was no existing grant to
+preserve or to anonymise. Choosing a permanent open-source licence is a decision
+that belongs to the authors and cannot be made anonymously on their behalf,
+because an irrevocable public grant would attach to a copyright holder who cannot
+be named during review.
+
+This licence is therefore scoped to the review period. It grants reviewers
+everything they need — running, modifying, and redistributing the Artifact within
+the review process — without pre-empting the authors' choice.
+
+On acceptance, this file is replaced by a permanent open-source licence naming the
+real copyright holders. See CITATION_AFTER_ACCEPTANCE.md, which records this as a
+required pre-release action.
+
+
+THIRD-PARTY MATERIAL
+--------------------
+
+No third-party source code is vendored into this repository. Third-party packages
+are declared as dependencies and retain their own licences; see
+THIRD_PARTY_NOTICES.md. Model weights and hosted model services are not
+redistributed here and remain subject to their own terms.

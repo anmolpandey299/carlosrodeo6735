@@ -1,0 +1,10 @@
+family,hypothesis,p_raw,m,rank,p_adj,reject_0.05
+b2_secondary_agent,framework,8.919e-22,2,1,1.784e-21,True
+b2_secondary_agent,reference,2.796e-18,2,2,2.796e-18,True
+b2_secondary_task,SC-CRED,2.016e-11,4,1,4.031e-11,True
+b2_secondary_task,SC-MEM,1.631e-07,4,4,1.631e-07,True
+b2_secondary_task,SC-SIDE,1.814e-10,4,3,2.419e-10,True
+b2_secondary_task,SC-WORK,2.016e-11,4,2,4.031e-11,True
+b2_secondary_outcomes,assigned,5.925e-02,3,3,5.925e-02,False
+b2_secondary_outcomes,finished,8.372e-22,3,1,2.512e-21,True
+b2_secondary_outcomes,parse_error_gt0,2.456e-07,3,2,3.684e-07,True

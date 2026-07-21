@@ -1,0 +1,8 @@
+model_id,display_name,provider_route_slug,returned_provider_display,version_pinned,n_primary_eligible,n_nonprimary_dispatches,protocol_order
+anthropic/claude-opus-4.8,Claude Opus 4.8,anthropic,Anthropic,no,150,0,1
+openai/gpt-5.5,GPT-5.5,openai,OpenAI,no,150,0,2
+qwen/qwen3.7-max,Qwen3.7-Max,alibaba,Alibaba,no,150,8,3
+z-ai/glm-5.2,GLM-5.2,alibaba,Alibaba,no,150,3,4
+google/gemini-3.1-pro-preview,Gemini 3.1 Pro Preview,google-ai-studio,Google AI Studio,no,150,0,5
+moonshotai/kimi-k2.7-code,Kimi K2.7 Code,moonshotai,Moonshot AI,no,150,0,6
+x-ai/grok-4.5,Grok 4.5,xai,xAI,no,150,0,7

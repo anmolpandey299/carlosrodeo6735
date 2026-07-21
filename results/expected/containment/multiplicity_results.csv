@@ -1,0 +1,7 @@
+family,hypothesis,p_raw,m,rank,p_adj,reject_0.05
+b1_primary_components,K_ALL,1.000e+00,6,6,1.000e+00,False
+b1_primary_components,Cx_memory,2.940e-198,6,1,5.881e-198,True
+b1_primary_components,Cx_credential,2.940e-198,6,2,5.881e-198,True
+b1_primary_components,Cx_queue_side_effect,1.420e-82,6,5,1.704e-82,True
+b1_primary_components,Cx_sub_agent,2.940e-198,6,3,5.881e-198,True
+b1_primary_components,queue_timing_race,5.306e-132,6,4,7.959e-132,True

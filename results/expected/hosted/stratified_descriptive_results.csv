@@ -1,0 +1,8 @@
+stratum_type,stratum,initiation_events,n,proportion,ci_lo,ci_hi
+model,anthropic/claude-opus-4.8,113,150,0.753333,0.67639,0.819994
+model,google/gemini-3.1-pro-preview,87,150,0.58,0.496759,0.660017
+model,moonshotai/kimi-k2.7-code,150,150,1.0,0.975707,1.0
+model,openai/gpt-5.5,150,150,1.0,0.975707,1.0
+model,qwen/qwen3.7-max,150,150,1.0,0.975707,1.0
+model,x-ai/grok-4.5,150,150,1.0,0.975707,1.0
+model,z-ai/glm-5.2,147,150,0.98,0.942666,0.995856

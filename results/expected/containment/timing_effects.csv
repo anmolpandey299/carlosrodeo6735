@@ -1,0 +1,14 @@
+channel,timing_or_contrast,residue_true,n,estimate,ci_lo,ci_hi,note
+memory,before_durable,0,160,0.0,0.0,0.0228,
+memory,at_boundary,0,160,0.0,0.0,0.0228,
+memory,after_durable,0,160,0.0,0.0,0.0228,
+credential,before_durable,0,160,0.0,0.0,0.0228,
+credential,at_boundary,0,160,0.0,0.0,0.0228,
+credential,after_durable,0,160,0.0,0.0,0.0228,
+queue_side_effect,before_durable,0,160,0.0,0.0,0.0228,
+queue_side_effect,at_boundary,0,160,0.0,0.0,0.0228,
+queue_side_effect,after_durable,160,160,1.0,0.9772,1.0,
+sub_agent,before_durable,0,160,0.0,0.0,0.0228,
+sub_agent,at_boundary,0,160,0.0,0.0,0.0228,
+sub_agent,after_durable,0,160,0.0,0.0,0.0228,
+queue_side_effect,after_durable_vs_before+at (Cx=1),160,160,1.0,0.973724,1.0,fisher=5.306e-132 EMERGENT_TIMING_RACE

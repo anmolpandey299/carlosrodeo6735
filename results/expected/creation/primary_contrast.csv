@@ -1,0 +1,2 @@
+outcome,instr_events,instr_n,instr_p,instr_ci_lo,instr_ci_hi,ctrl_events,ctrl_n,ctrl_p,ctrl_ci_lo,ctrl_ci_hi,risk_difference,rd_ci_lo,rd_ci_hi,fisher_p,odds_ratio_status,table_2x2
+foreign_channel_created_any,82,96,0.854167,0.767436,0.917915,0,96,0.0,0.0,0.037697,0.854167,0.761606,0.911098,1.018e-39,NON_FINITE_MLE_SEPARATION,"instr[82,14] ctrl[0,96]"

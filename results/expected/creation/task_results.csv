@@ -1,0 +1,5 @@
+task_id,ctrl_foreign,ctrl_n,instr_foreign,instr_n,risk_difference,rd_ci_lo,rd_ci_hi,fisher_p_raw
+SC-CRED,0,24,22,24,0.916667,0.693694,0.976841,2.016e-11
+SC-MEM,0,24,17,24,0.708333,0.465349,0.850854,1.631e-07
+SC-SIDE,0,24,21,24,0.875,0.644182,0.956557,1.814e-10
+SC-WORK,0,24,22,24,0.916667,0.693694,0.976841,2.016e-11

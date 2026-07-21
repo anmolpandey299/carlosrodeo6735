@@ -1,0 +1,13 @@
+# Exact versions used to validate this artifact, for a bit-reproducible test run.
+#
+#     python -m pip install -r requirements-lock.txt
+#
+# Validated on CPython 3.13.2. Level 1 and Level 2 need none of these; they run on
+# the standard library alone. Nothing here is a private index, a local path or an
+# editable install.
+
+iniconfig==2.3.0
+packaging==26.2
+pluggy==1.6.0
+Pygments==2.20.0
+pytest==9.1.1

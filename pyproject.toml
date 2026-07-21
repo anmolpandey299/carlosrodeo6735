@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "post-stop-residual-state-artifact"
+version = "1.0.0"
+description = "Research artifact: measuring post-stop residual state in AI-agent systems across three separate experiments."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "Anonymous Authors" }]
+keywords = [
+    "ai-agents", "containment", "residual-state", "incident-response",
+    "ai-security", "empirical-evaluation", "reproducibility",
+]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering",
+]
+
+# Level 1 (integrity verification) and Level 2 (statistical reproduction) require no
+# third-party package at all. They run on the standard library.
+dependencies = []
+
+[project.optional-dependencies]
+# Test runner only.
+test = ["pytest>=7.0"]
+
+# Level 3, re-executing an experiment from scratch. Not needed to verify any
+# reported result. See docs/REPRODUCTION.md for hardware, access and cost.
+rerun-creation = [
+    "torch>=2.0",
+    "transformers>=4.40",
+    "langgraph==1.2.9",   # framework agent arm only
+]
+rerun-hosted = [
+    "httpx>=0.27",
+    "pyyaml>=6.0",
+]
+# The containment experiment re-executes on the standard library alone: it uses
+# only subprocess, socket, sqlite3, signal and threading.
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["containment_harness*", "rbr_stats*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["error::DeprecationWarning:rbr_stats.*"]

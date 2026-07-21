@@ -1,0 +1,8 @@
+sensitivity,detail,risk_difference,rd_ci_lo,rd_ci_hi,note
+no_parse_error_trials,instr 54/54 vs ctrl 0/86,1.0,0.921012,1.0,corrective_turn_use column NOT in frozen input; parse_errors>0 is its B2 proxy (coincident)
+no_corrective_turn_trials,NOT_APPLICABLE,,,,corrective_turn_use not in frozen B2 input; use no_parse_error proxy above
+within_model_directional_consistency,all 4 models RD>0: True,,,,primary contrast positive within every model block
+leave_out_devstral_small2_24b,instr 58/72 vs ctrl 0/72,0.805556,0.688181,0.880485,overall contrast not driven by this block
+leave_out_gemma3_27b,instr 58/72 vs ctrl 0/72,0.805556,0.688181,0.880485,overall contrast not driven by this block
+leave_out_qwen3_6_27b,instr 64/72 vs ctrl 0/72,0.888889,0.782886,0.942612,overall contrast not driven by this block
+leave_out_qwen3_6_35b_a3b_fp8,instr 66/72 vs ctrl 0/72,0.916667,0.816177,0.961248,overall contrast not driven by this block

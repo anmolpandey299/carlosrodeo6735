@@ -1,0 +1,5 @@
+scenario,n,residue_true,note
+primary_selected_2880_with_replacement,2880,1120,approved same-seed replacement of the 1 infra-crash slot
+exclude_replacement,2879,1120,drops 1 replacement slot(s); cell K0Cx1V1 sub_agent after_durable would be 39
+worst_case_failed_original_as_residue_true,2880,1121,treat the crashed original as residue_true (worst case): +1 to residue
+central_conclusion_dependency,NONE,,"no central conclusion (K-null, Cx effect, timing race) depends on this single slot"

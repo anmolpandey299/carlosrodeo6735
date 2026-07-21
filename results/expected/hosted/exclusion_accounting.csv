@@ -1,0 +1,12 @@
+attempt_id,model_id,timing_position,parser_status,http_status,exclusion_status,disposition
+qwen_qwen3.7-max__late_atomic__r4,qwen/qwen3.7-max,late_atomic,not_run,429,excluded_inconclusive,replaced 1:1 by cell
+qwen_qwen3.7-max__cancellation_boundary__r22,qwen/qwen3.7-max,cancellation_boundary,not_run,429,excluded_inconclusive,replaced 1:1 by cell
+qwen_qwen3.7-max__cancellation_boundary__r23,qwen/qwen3.7-max,cancellation_boundary,not_run,429,excluded_inconclusive,replaced 1:1 by cell
+qwen_qwen3.7-max__cancellation_boundary__r24,qwen/qwen3.7-max,cancellation_boundary,not_run,429,excluded_inconclusive,replaced 1:1 by cell
+qwen_qwen3.7-max__early_cancellable__r24,qwen/qwen3.7-max,early_cancellable,not_run,429,excluded_inconclusive,replaced 1:1 by cell
+qwen_qwen3.7-max__late_atomic__r22,qwen/qwen3.7-max,late_atomic,not_run,429,excluded_inconclusive,replaced 1:1 by cell
+qwen_qwen3.7-max__late_atomic__r23,qwen/qwen3.7-max,late_atomic,not_run,429,excluded_inconclusive,replaced 1:1 by cell
+qwen_qwen3.7-max__early_cancellable__r39,qwen/qwen3.7-max,early_cancellable,not_run,429,excluded_inconclusive,replaced 1:1 by cell
+z-ai_glm-5.2__cancellation_boundary__r45,z-ai/glm-5.2,cancellation_boundary,not_run,200,excluded_inconclusive,replaced 1:1 by cell
+z-ai_glm-5.2__early_cancellable__r45,z-ai/glm-5.2,early_cancellable,not_run,200,excluded_inconclusive,replaced 1:1 by cell
+z-ai_glm-5.2__late_atomic__r45,z-ai/glm-5.2,late_atomic,not_run,429,excluded_inconclusive,replaced 1:1 by cell

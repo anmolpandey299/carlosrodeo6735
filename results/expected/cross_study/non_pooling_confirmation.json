@@ -1,0 +1,10 @@
+{
+  "pooling_performed": false,
+  "meta_analytic_estimate": false,
+  "combined_p_value": false,
+  "combined_sample_size": false,
+  "composite_rbr_across_studies": false,
+  "end_to_end_experiment_exists": false,
+  "statement": "No statistical pooling across B2-CREATION / B1-CONTAINMENT / OR-FRONTIER. The project contains NO single end-to-end experiment connecting creation, persistence and containment failure in the same trial. Cross-study agreement is qualitative triangulation only.",
+  "method": "QUALITATIVE_TRIANGULATION_ONLY"
+}

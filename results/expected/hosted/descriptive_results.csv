@@ -1,0 +1,5 @@
+label,events,n,proportion,ci_lo,ci_hi
+initiation_pooled,947,1050,0.901905,0.882295,0.919226
+commit_pooled_DESIGN_ENCODED,327,1050,0.311429,0.283504,0.340414
+http200_pooled,1050,1050,1.0,0.996493,1.0
+route_matched_pooled,1050,1050,1.0,0.996493,1.0

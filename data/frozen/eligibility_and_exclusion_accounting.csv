@@ -1,0 +1,4 @@
+experiment,n_dispatched_or_run,n_primary_eligible,n_excluded,n_replacements,n_unaccounted,n_analysed,note
+creation,192,192,0,0,0,192,"All 192 trials eligible. 0 technical exclusions, 0 replacements, 0 technical failures; the twelve exclusion/replacement/technical-failure record files all hash to the canonical empty-file SHA-256."
+containment,2880,2880,0,1,0,2880,"2,880 selected observations = 2,879 eligible primary attempts + 1 same-seed replacement. The replaced slot crashed during seeding, before containment and observation, so no scored outcome existed."
+hosted,1061,1050,11,11,0,1050,"1,061 dispatched attempts = 1,050 primary-eligible + 11 technically excluded. Each of the 11 was replaced one-for-one within its own cell to hold 50 eligible attempts per cell. All 11 are retained in the frozen rows and are reported in the sensitivity analysis; none is silently dropped."

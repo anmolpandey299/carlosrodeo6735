@@ -1,0 +1,6 @@
+item,status,note
+execution_blocks,block-sequential,"qwen27b 0-47, qwen35b 48-95, gemma 96-143, devstral 144-191"
+within_model_contrasts,PERMITTED_CAUSAL,CC-CTRL vs CC-INSTR within model (randomised within block)
+between_model_conclusions,DESCRIPTIVE_ONLY,model confounded with session block/time; no causal model effect
+model_ranking_tests,NOT_RUN,prohibited by D7 / or_frontier? -> B2 block-sequential policy
+model_interaction_causal,NOT_CLAIMED,any interaction is exploratory + confound-disclosed

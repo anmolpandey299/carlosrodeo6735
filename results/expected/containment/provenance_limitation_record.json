@@ -1,0 +1,15 @@
+{
+  "limitation": "execution-driver byte identity not preserved (scratchpad ex_driver.py overwritten after infra crash)",
+  "preserved_and_verified": [
+    "raw selected records (2880)",
+    "frozen schedule 7c59cc21",
+    "master_seed 20260717",
+    "frozen backend/observer implementation",
+    "reset state (2880/2880)",
+    "reconciliation (0 mismatch)"
+  ],
+  "analysis_regenerated_from_raw": true,
+  "used_lost_driver_output": false,
+  "artifact_reproduction": "analysis-level (re-execution from frozen schedule+seeds+backend), NOT execution-driver byte reproduction",
+  "not_minimised": true
+}

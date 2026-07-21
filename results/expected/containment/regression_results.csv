@@ -1,0 +1,4 @@
+item,status,note
+logistic_regression,NOT_APPLICABLE,"multiple cells exhibit complete separation (Cx neutralisation -> 0/40); no finite MLE; primary analysis is exact cell counts + risk differences + Fisher, per charter 9.5"
+design_matrix_rank,NOT_COMPUTED,regression not used
+separation_diagnostic,COMPLETE_SEPARATION_PRESENT,"Cx1 channels memory/credential/sub_agent -> residue 0/n; report as separation, no OR"

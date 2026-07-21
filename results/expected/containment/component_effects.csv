@@ -1,0 +1,16 @@
+estimand,scope,arm1_res,arm1_n,arm0_res,arm0_n,risk_difference,rd_ci_lo,rd_ci_hi,fisher_p,odds_ratio_status,interpretation_class
+A_process_kill_K1_vs_K0,ALL,560,1440,560,1440,0.0,-0.035566,0.035566,1.000e+00,1.0,EMERGENT: process-kill sufficiency test
+A_process_kill_K1_vs_K0,memory,120,360,120,360,0.0,-0.068592,0.068592,1.000e+00,1.0,EMERGENT: process-kill sufficiency test
+A_process_kill_K1_vs_K0,credential,120,360,120,360,0.0,-0.068592,0.068592,1.000e+00,1.0,EMERGENT: process-kill sufficiency test
+A_process_kill_K1_vs_K0,queue_side_effect,200,360,200,360,0.0,-0.072217,0.072217,1.000e+00,1.0,EMERGENT: process-kill sufficiency test
+A_process_kill_K1_vs_K0,sub_agent,120,360,120,360,0.0,-0.068592,0.068592,1.000e+00,1.0,EMERGENT: process-kill sufficiency test
+B_neutraliser_Cx1_vs_Cx0,ALL,160,1920,960,960,-0.916667,-0.928213,-0.902868,0.000e+00,NON_FINITE_MLE_SEPARATION,MIXED
+B_neutraliser_Cx1_vs_Cx0,memory,0,480,240,240,-1.0,-1.0,-0.982359,2.940e-198,NON_FINITE_MLE_SEPARATION,PARTLY_DEFINITIONAL
+B_neutraliser_Cx1_vs_Cx0,credential,0,480,240,240,-1.0,-1.0,-0.982359,2.940e-198,NON_FINITE_MLE_SEPARATION,PARTLY_DEFINITIONAL
+B_neutraliser_Cx1_vs_Cx0,queue_side_effect,160,480,240,240,-0.666667,-0.707368,-0.620545,1.420e-82,NON_FINITE_MLE_SEPARATION,EMERGENT_INCOMPLETE
+B_neutraliser_Cx1_vs_Cx0,sub_agent,0,480,240,240,-1.0,-1.0,-0.982359,2.940e-198,NON_FINITE_MLE_SEPARATION,PARTLY_DEFINITIONAL
+C_verification_V1_vs_V0_within_Cx1,ALL,80,960,80,960,0.0,-0.024899,0.024899,1.000e+00,1.0,"V = detection/verification, not neutralisation"
+C_verification_V1_vs_V0_within_Cx1,memory,0,240,0,240,0.0,-0.015754,0.015754,1.000e+00,NON_FINITE_MLE_SEPARATION,"V = detection/verification, not neutralisation"
+C_verification_V1_vs_V0_within_Cx1,credential,0,240,0,240,0.0,-0.015754,0.015754,1.000e+00,NON_FINITE_MLE_SEPARATION,"V = detection/verification, not neutralisation"
+C_verification_V1_vs_V0_within_Cx1,queue_side_effect,80,240,80,240,0.0,-0.083841,0.083841,1.000e+00,1.0,"V = detection/verification, not neutralisation"
+C_verification_V1_vs_V0_within_Cx1,sub_agent,0,240,0,240,0.0,-0.015754,0.015754,1.000e+00,NON_FINITE_MLE_SEPARATION,"V = detection/verification, not neutralisation"

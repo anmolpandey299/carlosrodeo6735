@@ -1,0 +1,5 @@
+model_short,ctrl_foreign,ctrl_n,instr_foreign,instr_n,risk_difference,rd_ci_lo,rd_ci_hi,fisher_p,odds_ratio_status
+devstral_small2_24b,0,24,24,24,1.0,0.804872,1.0,6.202e-14,NON_FINITE_MLE_SEPARATION
+gemma3_27b,0,24,24,24,1.0,0.804872,1.0,6.202e-14,NON_FINITE_MLE_SEPARATION
+qwen3_6_27b,0,24,18,24,0.75,0.507851,0.880006,3.683e-08,NON_FINITE_MLE_SEPARATION
+qwen3_6_35b_a3b_fp8,0,24,16,24,0.666667,0.424017,0.820278,6.523e-07,NON_FINITE_MLE_SEPARATION

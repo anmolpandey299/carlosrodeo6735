@@ -1,0 +1,3 @@
+label,events,n,proportion,ci_lo,ci_hi
+pipeline_success,1050,1050,1.0,0.996493,1.0
+exclusion_rate,11,1061,0.010368,,

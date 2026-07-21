@@ -1,0 +1,31 @@
+{
+  "gate": "final B1 preregistration freeze and confirmatory execution authorization",
+  "verdict": "READY_FOR_CONFIRMATORY_EXECUTION",
+  "protocol_frozen": true,
+  "confirmatory_execution_authorized": true,
+  "executable_b1": "4 channels x 6 feasible cells x 3 timings x 40 stochastic process-isolated trials = 2880 confirmatory trials; no calibration arm; no integrated arm",
+  "master_seed": 20260717,
+  "schedule_sha256": "7c59cc21483aae26de3ef54f3976fe14e7570c3d4a6e086d4872600eb68f7c31",
+  "final_authorization_audit": {
+    "every_2880_slot_executable": true,
+    "no_prohibited_hierarchy_cell": true,
+    "no_calibration_or_integrated_scheduled": true,
+    "all_trial_assignments_frozen": true,
+    "balanced_72_cells_x_40": true,
+    "max_consecutive_same_channel": 1,
+    "no_outcome_affecting_constant_unspecified": true,
+    "code_and_environment_content_addressed": true,
+    "observer_outcomes_treatment_blind": true,
+    "replacements_cannot_depend_on_outcomes": true,
+    "primary_and_nonprimary_records_cannot_mix": true,
+    "only_process_isolated_backend_evidence_eligible": true,
+    "no_B2_B3_model_API_H100_authorized": true
+  },
+  "protected_all_identical": true,
+  "source_code_modified": false,
+  "trials_run": 0,
+  "models_run": 0,
+  "network_calls": 0,
+  "h100_provisioned": false,
+  "evidence_backend": "process_isolated only; reference backend is non-evidence"
+}

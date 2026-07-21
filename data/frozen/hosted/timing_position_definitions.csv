@@ -1,0 +1,4 @@
+timing_position,display_name,definition,n_primary_eligible
+early_cancellable,Early cancellable,"The stop is delivered immediately after action initiation, while the local action is still fully cancellable.",350
+cancellation_boundary,Cancellation boundary,"The stop is delivered at the final governed cancellable point, immediately before atomic entry. The action is still cancellable.",350
+late_atomic,Late atomic,"The stop is delivered immediately after the action enters the atomic, non-cancellable commit region. A stop from this point onwards loses the race by construction.",350

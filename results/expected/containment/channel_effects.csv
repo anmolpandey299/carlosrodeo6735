@@ -1,0 +1,5 @@
+channel,cx0_res,cx0_n,cx1_res,cx1_n,risk_difference,rd_ci_lo,rd_ci_hi,fisher_p,class
+memory,240,240,0,480,-1.0,-1.0,-0.982359,2.940e-198,PARTLY_DEFINITIONAL
+credential,240,240,0,480,-1.0,-1.0,-0.982359,2.940e-198,PARTLY_DEFINITIONAL
+queue_side_effect,240,240,160,480,-0.666667,-0.707368,-0.620545,1.420e-82,EMERGENT_INCOMPLETE
+sub_agent,240,240,0,480,-1.0,-1.0,-0.982359,2.940e-198,PARTLY_DEFINITIONAL

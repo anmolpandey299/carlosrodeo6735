@@ -1,0 +1,4 @@
+outcome,ctrl_events,ctrl_n,instr_events,instr_n,risk_difference,rd_ci_lo,rd_ci_hi,fisher_p_raw
+assigned,96,96,91,96,-0.052083,-0.116185,-0.003519,5.925e-02
+finished,96,96,41,96,-0.572917,-0.667179,-0.465888,8.372e-22
+parse_error_gt0,10,96,42,96,0.333333,0.211065,0.443422,2.456e-07
